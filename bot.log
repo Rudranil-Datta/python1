@@ -1,0 +1,69 @@
+2026-05-01 19:42:46,737 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.001
+2026-05-01 19:42:48,440 | ERROR | MARKET order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 19:52:14,388 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.001
+2026-05-01 19:52:15,879 | ERROR | MARKET order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 19:54:11,357 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.001
+2026-05-01 19:54:12,019 | ERROR | MARKET order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 19:56:04,602 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.001
+2026-05-01 19:56:05,257 | ERROR | MARKET order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 19:57:25,575 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.001
+2026-05-01 19:57:27,029 | ERROR | MARKET order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 20:03:56,652 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:03:56,652 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.001
+2026-05-01 20:03:56,922 | INFO | MARKET order response: {}
+2026-05-01 20:04:02,292 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:04:02,292 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.001
+2026-05-01 20:04:02,548 | INFO | MARKET order response: {}
+2026-05-01 20:05:03,754 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:05:03,754 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.01
+2026-05-01 20:05:03,999 | INFO | MARKET order response: {}
+2026-05-01 20:07:51,839 | ERROR | Client initialization failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 20:07:51,839 | ERROR | MARKET order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-01 20:08:18,286 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:08:18,287 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.01
+2026-05-01 20:08:18,738 | INFO | MARKET order response: {}
+2026-05-01 20:10:50,045 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:10:50,045 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.01
+2026-05-01 20:10:50,551 | INFO | MARKET order response:
+{}
+2026-05-01 20:10:57,949 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:10:57,950 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.01
+2026-05-01 20:10:58,289 | INFO | MARKET order response:
+{}
+2026-05-01 20:11:49,262 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:11:49,262 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.01
+2026-05-01 20:11:49,843 | INFO | MARKET order response:
+{}
+2026-05-01 20:15:01,284 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:15:01,285 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.01
+2026-05-01 20:15:01,544 | INFO | MARKET order response:
+{}
+2026-05-01 20:20:40,428 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:20:40,429 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.01
+2026-05-01 20:20:40,703 | INFO | MARKET order response:
+{}
+2026-05-01 20:26:53,710 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:26:53,710 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.01
+2026-05-01 20:26:53,996 | INFO | MARKET order response:
+{}
+2026-05-01 20:32:23,752 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:32:23,753 | INFO | Placing LIMIT order | BTCUSDT | SELL | qty=0.01 | price=60000.0
+2026-05-01 20:32:24,435 | INFO | LIMIT order response:
+{}
+2026-05-01 20:40:21,251 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:40:21,253 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.01
+2026-05-01 20:40:21,505 | WARNING | MARKET order returned empty payload. Request was accepted but no order fields were returned.
+2026-05-01 20:40:21,506 | INFO | MARKET order response:
+{}
+2026-05-01 20:51:39,912 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:51:39,913 | INFO | Placing MARKET order | BTCUSDT | BUY | qty=0.01
+2026-05-01 20:51:40,247 | INFO | MARKET order response:
+{}
+2026-05-01 20:52:09,688 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:52:09,689 | INFO | Placing LIMIT order | BTCUSDT | SELL | qty=0.01 | price=60000.0
+2026-05-01 20:52:09,969 | INFO | LIMIT order response:
+{}
+2026-05-01 20:52:16,339 | INFO | Connected to Binance Futures Testnet successfully
+2026-05-01 20:52:16,339 | INFO | Placing STOP-LIMIT order | BTCUSDT | BUY | qty=0.01 | price=60000.0 | stop=60500.0
+2026-05-01 20:52:16,622 | INFO | STOP-LIMIT order response:
+{}
